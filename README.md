@@ -49,3 +49,6 @@ Dostupné na tomto odkazu [Webová prezentace portfolia](https://dawissl.github.
 
 ---
 Markdown syntax pro tvorbu obsahu [Markdown](/zakladni_sytax_markdown.md)
+
+---
+Návod na vytvoření vlastního portfolia z této šablony [Návod](/navod_na_rozbehnuti_portfolia.md)
