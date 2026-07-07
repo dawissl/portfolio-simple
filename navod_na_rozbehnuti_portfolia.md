@@ -41,6 +41,25 @@ Po uložení změny stačí počkat cca minutu, GitHub Pages se přebuildí auto
 
 Nové bloky přidáváte jako další `.md` soubory do `portfolio/blocks/` (praktická část) a `portfolio/teorie/` (teorie) a přidáte na ně odkaz do `README.md`, stejně jako u bloků 1–7.
 
+### Odstranění ukázkových bloků
+
+Šablona obsahuje 7 už vyplněných ukázkových bloků (Python, webová stránka, 3D grafika, Arduino, vektorová grafika, 3D tisk, střih videa). Ty slouží jako vzor a do vašeho portfolia nepatří – je potřeba je smazat a nahradit vlastními:
+
+1. Ve svém repozitáři na GitHubu otevřete složku `portfolio/blocks/`.
+2. U každého souboru, který nechcete použít (např. `blok-01.md` až `blok-07.md`), klikněte na tři tečky u souboru (nebo ho otevřete a v editaci zvolte možnost smazat) a potvrďte commit.
+3. Stejně postupujte ve složce `portfolio/teorie/` u odpovídajících souborů `teorie-01.md` až `teorie-07.md`.
+4. Pokud pracujete s repozitářem lokálně (přes Git), stačí smazat soubory ve složkách a změny commitnout a pushnout stejně jako u jakékoli jiné úpravy.
+
+### Aktualizace README
+
+`README.md` není jen popis repozitáře – je to zároveň **úvodní stránka (landing page)** vašeho webu, protože se zobrazuje na hlavní adrese portfolia. Po smazání ukázkových bloků a přidání vlastních je proto nutné README aktualizovat, jinak budou odkazy na hlavní stránce vést na soubory, které už neexistují:
+
+- Odstraňte odkazy na smazané ukázkové bloky.
+- Přidejte odkazy na vaše nové bloky (praktická část i teoretické pozadí) ve stejném formátu, v jakém jsou uvedeny stávající bloky.
+- Zkontrolujte i odkaz na `about.md` a na návod k Markdown syntaxi, ať zůstanou funkční.
+
+Pokud zatím nechcete řešit mazání souborů, postačí z `README.md` odstranit části odkazující na tyto soubory a fyzicky mohou zůstat a z webové stránky se na ně nedostanete.
+
 ---
 
 # Přehled témat (themes), která jdou nastavit bez velké práce
