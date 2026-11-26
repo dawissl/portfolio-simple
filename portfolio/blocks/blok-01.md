@@ -8,11 +8,7 @@ Chtěl jsem vytvořit aplikaci, která mi pomůže sledovat, kolik jsem ten den 
 
 ## Postup
 
-Nejdřív jsem si nakreslil na papír, co aplikace má umět – přidat záznam, zobrazit historii a vymazat dnešní data. Pak jsem začal programovat postupně: nejdřív funkci pro přidávání záznamu, pak čtení ze souboru a nakonec výpočet součtu.
 
-Největší problém byl, když jsem zapomněl ošetřit případ, že soubor ještě neexistuje – program padal s `FileNotFoundError`. Vyřešil jsem to přes `try/except` a výchozí prázdný seznam.
-
-Průběžně jsem commitoval na GitHub s popisnými zprávami, abych se mohl vrátit k předchozí verzi, když jsem něco pokazil.
 
 ---
 
