@@ -8,16 +8,6 @@ Chtěl jsem vytvořit aplikaci, která mi pomůže sledovat, kolik jsem ten den 
 
 ## Postup
 
-
-
----
-
-## Výstupy
-
-- Soubory `main.py` a `uloziste.py` na GitHubu
-- Data se ukládají do `data/zaznamy.txt`
-- Ukázka výstupu aplikace:
-
 ```
 === Sledování pitného režimu ===
 1) Přidat záznam
