@@ -2,7 +2,7 @@
 
 ## Co jsem se naučil
 
-V tomto bloku jsem poprvé psal větší program rozdělený do více souborů. Pochopil jsem, proč se kód dělí do funkcí a modulů – když jsem měl vše v jednom souboru, začalo být velmi těžké se v tom orientovat.
+V xxxx
 
 ---
 
