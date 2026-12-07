@@ -12,9 +12,7 @@ Prohlížeč stáhne HTML soubor, přečte ho a sestaví z něj stromovou strukt
 
 ---
 
-## CSS Custom Properties (proměnné)
 
-Při dark mode jsem pochopila, k čemu jsou CSS proměnné. Definuji je jednou v `:root` a pak je používám všude:
 
 ```css
 :root {
